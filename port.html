@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessy Jeba Sijho S | Professional Portfolio</title>
+    <style>
+        :root {
+            --bg-light: linear-gradient(to bottom right, #fdfbfb, #ebedee);
+            --bg-dark: #0e0e0e;
+            --text-dark: #f5f5f5;
+            --card-light: linear-gradient(135deg, #ffffff, #f5f7fa);
+            --card-dark: #1a1a1a;
+            --accent: #2C3E50;
+            --accent-hover: #1ABC9C;
+            --highlight: #E67E22;
+            --nav-bg: #2C3E50;
+        }
+
+        body {
+            background: var(--bg-light);
+            color: #2c3e50;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            transition: background 0.5s, color 0.5s;
+            overflow-x: hidden;
+        }
+
+        body.dark-mode {
+            background: var(--bg-dark);
+            color: var(--text-dark);
+        }
+
+        body.dark-mode h1,
+        body.dark-mode h2,
+        body.dark-mode h3,
+        body.dark-mode p,
+        body.dark-mode a,
+        body.dark-mode li,
+        body.dark-mode span,
+        body.dark-mode button {
+            color: var(--text-dark) !important;
+        }
+
+        header {
+            position:relative;
+            background: var(--nav-bg);
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+           
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.3rem;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.85;
+        }
+
+        #toggleDark {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            padding: 0.5rem 1rem;
+            background: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .dark-mode #toggleDark {
+            background: #333;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            background: var(--nav-bg);
+            padding: 1rem 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-hover);
+        }
+
+        .section {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: auto;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card {
+            background: var(--card-light);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2.5rem;
+        }
+
+        .dark-mode .card {
+            background: var(--card-dark);
+        }
+
+        .card h2 {
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .dark-mode .card h2 {
+            color: var(--text-dark);
+            border-bottom: 2px solid var(--text-dark);
+        }
+
+        .gif-container {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+
+        .gif-container img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .download-btn {
+            background: var(--accent);
+            color: white;
+            padding: 0.8rem 1.6rem;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.3s, transform 0.2s;
+            display: inline-block;
+        }
+
+        .download-btn:hover {
+            background: var(--accent-hover);
+            transform: scale(1.05);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .skill-btn {
+            padding: 0.6rem 1.2rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .skill-btn:hover {
+            background: var(--accent-hover);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--nav-bg);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blessy Jeba Sijho S</h1>
+        <p>Web Developer | UI/UX Designer | Tech Enthusiast</p>
+        <button id="toggleDark">Toggle Dark Mode</button>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="section card">
+        <h2>About Me</h2>
+        <p>I am a results-driven web developer with a passion for creating intuitive, user-friendly, and visually appealing digital experiences. I specialize in responsive design, front-end technologies, and crafting seamless user journeys that merge creativity with functionality.</p>
+        <div class="gif-container">
+            <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Coding GIF">
+        </div>
+    </section>
+
+    <section id="skills" class="section card">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <button class="skill-btn">HTML</button>
+            <button class="skill-btn">CSS</button>
+            <button class="skill-btn">JavaScript</button>
+            <button class="skill-btn">Teamwork</button>
+            <button class="skill-btn">Problem Solving</button><br>
+            <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+        </div>
+    </section>
+
+    <section id="projects" class="section card">
+        <h2>Projects</h2>
+        <div>
+            
+        <div class="project-item">
+            <h3>WeatherReport</h3>
+            <p>Description of your awesome project.</p>
+            <a href="index2.html" >Weather-report</a>
+        </div>
+        
+        <div class="blog-post">
+            <h3>My First Blog Post</h3>
+            <p>Here is blog about me click below link to know</p>
+            <a href="index1.html" >blog</a>
+            
+        </div>
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" alt="Project GIF">
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="section card">
+        <h2>Resume</h2>
+        <p>Click below to download my resume:</p>
+        <a href="Sijho.Resume.pdf.pdf" download>Download Resume</a>
+    </section>
+
+    <section id="contact" class="section card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:blessysijho@gmail.com">blessysijho@gmail.com</a></p>
+        <p>Phone: +91 99431 82196</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/sijho-s-b211ba379">linkedin.com/in/blessysijho</a></p>
+        
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Blessy Jeba Sijho S. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('toggleDark').addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        const sections = document.querySelectorAll('.section');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
